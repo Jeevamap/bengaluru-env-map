@@ -30,4 +30,14 @@ const stationsApi = (key: string | undefined, env: Record<string, string>): Plug
 
 export default defineConfig(({ mode }) => ({
   plugins: [react(), stationsApi(loadEnv(mode, process.cwd(), '').OPENAQ_API_KEY, loadEnv(mode, process.cwd(), ''))],
+  build: {
+    rolldownOptions: {
+      output: {
+        // Hosts without a MIME type for .mjs (Hostinger) serve it as text/plain, and Chrome then
+        // refuses to start MapLibre's module worker, leaving the map blank. Ship it as .js instead.
+        assetFileNames: (asset) =>
+          asset.names?.[0]?.endsWith('.mjs') ? 'assets/[name]-[hash].js' : 'assets/[name]-[hash][extname]',
+      },
+    },
+  },
 }))

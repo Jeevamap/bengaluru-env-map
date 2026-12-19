@@ -1,0 +1,3 @@
+AddType text/javascript .mjs
+AddType application/geo+json .geojson
+AddType application/manifest+json .webmanifest
