@@ -1,4 +1,4 @@
-# Bengaluru Environment Map
+# Jeeva Map
 
 Ward-by-ward heat, greenery, lakes, industry, major roads and waste sites for Bengaluru (Greater Bengaluru Authority, 369 wards, 2025 delimitation),
 with live air readings for the selected ward.
