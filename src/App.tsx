@@ -726,7 +726,7 @@ export default function App() {
           }}
         />
         <header>
-          <h1>Jeeva Map</h1>
+          <h1><img className="logo" src="/logo.svg" alt="Jeeva Map" width={160} height={40} /></h1>
           <p className="tagline">What a rental listing won’t tell you: heat, greenery, lakes, industry and air, ward by ward.</p>
         </header>
 
